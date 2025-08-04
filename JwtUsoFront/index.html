@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <title>Teste JWT ASP.NET</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 30px; }
+    input, button { margin: 5px 0; padding: 8px; width: 300px; }
+    pre { background: #f4f4f4; padding: 10px; white-space: pre-wrap; word-wrap: break-word; }
+  </style>
+</head>
+<body>
+  <h2>Login com JWT (ASP.NET Core)</h2>
+
+  <input type="text" id="username" placeholder="Usuário (admin ou user)" /><br>
+  <input type="password" id="password" placeholder="Senha (admin123 ou user123)" /><br>
+  <button onclick="login()">Login</button>
+
+  <h3>Token JWT:</h3>
+  <pre id="tokenDisplay">Nenhum token gerado ainda.</pre>
+
+  <h3>Testar rotas protegidas:</h3>
+  <button onclick="callEndpoint('admin-only')">/secure/admin-only</button>
+  <button onclick="callEndpoint('user-only')">/secure/user-only</button>
+  <button onclick="callEndpoint('qualquer-logado')">/secure/qualquer-logado</button>
+
+  <h3>Resposta da API:</h3>
+  <pre id="apiResponse">Nenhuma resposta ainda.</pre>
+
+  <script>
+    let token = "";
+
+    async function login() {
+      const username = document.getElementById("username").value;
+      const password = document.getElementById("password").value;
+
+      const res = await fetch("http://localhost:5071/auth/login", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ username, password })
+      });
+
+      const data = await res.json();
+
+      if (res.ok) {
+        token = data.token;
+        document.getElementById("tokenDisplay").textContent = token;
+      } else {
+        document.getElementById("tokenDisplay").textContent = "Erro de login: " + JSON.stringify(data);
+        token = "";
+      }
+    }
+
+    async function callEndpoint(path) {
+      if (!token) {
+        alert("Você precisa fazer login primeiro.");
+        return;
+      }
+
+      const res = await fetch(`http://localhost:5071/secure/${path}`, {
+        headers: { "Authorization": "Bearer " + token }
+      });
+
+      const data = await res.text();
+
+      document.getElementById("apiResponse").textContent =
+        `Status: ${res.status}\nResposta: ${data}`;
+    }
+  </script>
+</body>
+</html>

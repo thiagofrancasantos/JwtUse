@@ -1,0 +1,185 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\4134634\\source\\repos\\JwtUso\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{09F3CA60-8785-42EE-B183-0F6CD534D19E}|JwtUso\\JwtUso.csproj|c:\\users\\4134634\\source\\repos\\jwtuso\\jwtuso\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09F3CA60-8785-42EE-B183-0F6CD534D19E}|JwtUso\\JwtUso.csproj|solutionrelative:jwtuso\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09F3CA60-8785-42EE-B183-0F6CD534D19E}|JwtUso\\JwtUso.csproj|c:\\users\\4134634\\source\\repos\\jwtuso\\jwtuso\\controllers\\securecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09F3CA60-8785-42EE-B183-0F6CD534D19E}|JwtUso\\JwtUso.csproj|solutionrelative:jwtuso\\controllers\\securecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09F3CA60-8785-42EE-B183-0F6CD534D19E}|JwtUso\\JwtUso.csproj|c:\\users\\4134634\\source\\repos\\jwtuso\\jwtuso\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09F3CA60-8785-42EE-B183-0F6CD534D19E}|JwtUso\\JwtUso.csproj|solutionrelative:jwtuso\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09F3CA60-8785-42EE-B183-0F6CD534D19E}|JwtUso\\JwtUso.csproj|c:\\users\\4134634\\source\\repos\\jwtuso\\jwtuso\\model\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09F3CA60-8785-42EE-B183-0F6CD534D19E}|JwtUso\\JwtUso.csproj|solutionrelative:jwtuso\\model\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09F3CA60-8785-42EE-B183-0F6CD534D19E}|JwtUso\\JwtUso.csproj|c:\\users\\4134634\\source\\repos\\jwtuso\\jwtuso\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09F3CA60-8785-42EE-B183-0F6CD534D19E}|JwtUso\\JwtUso.csproj|solutionrelative:jwtuso\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09F3CA60-8785-42EE-B183-0F6CD534D19E}|JwtUso\\JwtUso.csproj|c:\\users\\4134634\\source\\repos\\jwtuso\\jwtuso\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{09F3CA60-8785-42EE-B183-0F6CD534D19E}|JwtUso\\JwtUso.csproj|solutionrelative:jwtuso\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09F3CA60-8785-42EE-B183-0F6CD534D19E}|JwtUso\\JwtUso.csproj|c:\\users\\4134634\\source\\repos\\jwtuso\\jwtuso\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09F3CA60-8785-42EE-B183-0F6CD534D19E}|JwtUso\\JwtUso.csproj|solutionrelative:jwtuso\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09F3CA60-8785-42EE-B183-0F6CD534D19E}|JwtUso\\JwtUso.csproj|c:\\users\\4134634\\source\\repos\\jwtuso\\jwtuso\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{09F3CA60-8785-42EE-B183-0F6CD534D19E}|JwtUso\\JwtUso.csproj|solutionrelative:jwtuso\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09F3CA60-8785-42EE-B183-0F6CD534D19E}|JwtUso\\JwtUso.csproj|c:\\users\\4134634\\source\\repos\\jwtuso\\jwtuso\\jwtuso.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{09F3CA60-8785-42EE-B183-0F6CD534D19E}|JwtUso\\JwtUso.csproj|solutionrelative:jwtuso\\jwtuso.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09F3CA60-8785-42EE-B183-0F6CD534D19E}|JwtUso\\JwtUso.csproj|c:\\users\\4134634\\source\\repos\\jwtuso\\jwtuso\\jwtuso.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{09F3CA60-8785-42EE-B183-0F6CD534D19E}|JwtUso\\JwtUso.csproj|solutionrelative:jwtuso\\jwtuso.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\4134634\\source\\repos\\JwtUso\\JwtUso\\Model\\LoginRequestDto.cs",
+              "RelativeDocumentMoniker": "JwtUso\\Model\\LoginRequestDto.cs",
+              "ToolTip": "C:\\Users\\4134634\\source\\repos\\JwtUso\\JwtUso\\Model\\LoginRequestDto.cs",
+              "RelativeToolTip": "JwtUso\\Model\\LoginRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T17:49:16.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\4134634\\source\\repos\\JwtUso\\JwtUso\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "JwtUso\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\4134634\\source\\repos\\JwtUso\\JwtUso\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "JwtUso\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAtwB4AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T16:50:43.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\4134634\\source\\repos\\JwtUso\\JwtUso\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "JwtUso\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\4134634\\source\\repos\\JwtUso\\JwtUso\\Services\\UserService.cs",
+              "RelativeToolTip": "JwtUso\\Services\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T16:49:59.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\4134634\\source\\repos\\JwtUso\\JwtUso\\appsettings.json",
+              "RelativeDocumentMoniker": "JwtUso\\appsettings.json",
+              "ToolTip": "C:\\Users\\4134634\\source\\repos\\JwtUso\\JwtUso\\appsettings.json",
+              "RelativeToolTip": "JwtUso\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-04T16:52:41.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SecureController.cs",
+              "DocumentMoniker": "C:\\Users\\4134634\\source\\repos\\JwtUso\\JwtUso\\Controllers\\SecureController.cs",
+              "RelativeDocumentMoniker": "JwtUso\\Controllers\\SecureController.cs",
+              "ToolTip": "C:\\Users\\4134634\\source\\repos\\JwtUso\\JwtUso\\Controllers\\SecureController.cs",
+              "RelativeToolTip": "JwtUso\\Controllers\\SecureController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T16:52:27.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\4134634\\source\\repos\\JwtUso\\JwtUso\\Program.cs",
+              "RelativeDocumentMoniker": "JwtUso\\Program.cs",
+              "ToolTip": "C:\\Users\\4134634\\source\\repos\\JwtUso\\JwtUso\\Program.cs",
+              "RelativeToolTip": "JwtUso\\Program.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAuwCkAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T16:51:51.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\4134634\\source\\repos\\JwtUso\\JwtUso\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "JwtUso\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\4134634\\source\\repos\\JwtUso\\JwtUso\\Properties\\launchSettings.json",
+              "RelativeToolTip": "JwtUso\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-04T16:58:37.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\4134634\\source\\repos\\JwtUso\\JwtUso\\Model\\User.cs",
+              "RelativeDocumentMoniker": "JwtUso\\Model\\User.cs",
+              "ToolTip": "C:\\Users\\4134634\\source\\repos\\JwtUso\\JwtUso\\Model\\User.cs",
+              "RelativeToolTip": "JwtUso\\Model\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T16:49:11.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "JwtUso.http",
+              "DocumentMoniker": "C:\\Users\\4134634\\source\\repos\\JwtUso\\JwtUso\\JwtUso.http",
+              "RelativeDocumentMoniker": "JwtUso\\JwtUso.http",
+              "ToolTip": "C:\\Users\\4134634\\source\\repos\\JwtUso\\JwtUso\\JwtUso.http",
+              "RelativeToolTip": "JwtUso\\JwtUso.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-08-04T16:58:18.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "JwtUso.csproj",
+              "DocumentMoniker": "C:\\Users\\4134634\\source\\repos\\JwtUso\\JwtUso\\JwtUso.csproj",
+              "RelativeDocumentMoniker": "JwtUso\\JwtUso.csproj",
+              "ToolTip": "C:\\Users\\4134634\\source\\repos\\JwtUso\\JwtUso\\JwtUso.csproj",
+              "RelativeToolTip": "JwtUso\\JwtUso.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-04T16:48:52.188Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
